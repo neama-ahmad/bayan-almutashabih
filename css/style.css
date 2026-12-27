@@ -419,3 +419,37 @@
   #more:hover {
     opacity: 0.94;
   }
+
+  .site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 2.5rem auto 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-family: 'Flat', sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 4px 12px;
+  border: 1.5px solid var(--primary-border);
+  border-radius: 999px;
+  background: var(--primary-light);
+  transition: all 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: var(--primary-hover);
+  border-color: var(--primary);
+}
