@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "بيان المتشابه",
+  "short_name": "بيان المتشابه",
+  "description": "محرك بحث متكامل لمتشابهات القرآن الكريم مع عرض الآية القبلية والبعدية لتثبيت الحفظ.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#faf8f4",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
