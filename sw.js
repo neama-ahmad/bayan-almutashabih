@@ -1,6 +1,6 @@
 /* Service Worker — بيان المتشابه
    غيّر رقم VERSION عند أي تعديل على ملفات الموقع ليصل التحديث للمستخدمين. */
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = `bayan-shell-${VERSION}`;
 const RUNTIME = `bayan-runtime-${VERSION}`;
 const DATA = "bayan-data-v1";            // نص المصحف: ثابت لا يُحذف مع تغيّر الإصدار
