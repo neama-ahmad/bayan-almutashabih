@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>بيان المتشابه</title>
   <link rel="icon" href="img/logo2.jpg">
+  <meta name="description" content="محرك بحث متكامل لمتشابهات القرآن الكريم مع عرض الآية القبلية والبعدية.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#faf8f4">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="بيان المتشابه">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
@@ -12,11 +21,17 @@
  
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/mobile-style.css">
-
+  <link rel="stylesheet" href="css/pwa.css">
 </head>
 <body>
 
   <div class="top-bar">
+    
+    <button type="button" id="installBtn" class="theme-toggle" hidden>
+        <span><i class="fa-solid fa-download"></i></span>
+        <span>تثبيت التطبيق</span>
+    </button>
+    
     <button type="button" id="themeToggle" class="theme-toggle" aria-label="تبديل المظهر">
       <span id="themeIcon"><i class="fa-solid fa-moon"></i></span>
       <span id="themeText">الوضع الليلي</span>
@@ -64,5 +79,6 @@
   <button id="more" hidden>عرض المزيد من النتائج</button>
   
   <script src="js/logic.js"></script>
+  <script src="js/pwa.js"></script>
 </body>
 </html>
